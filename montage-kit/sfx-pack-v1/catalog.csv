@@ -141,3 +141,23 @@
 08_magic-sparkle/kit-magic-shimmer.wav,08_magic-sparkle,لمعة سحرية,لمعة اللوغو أو الجواب,3.3,synthetic (montage-kit),montage-kit,,magic-shimmer,
 08_magic-sparkle/kit-magic-wand.wav,08_magic-sparkle,عصا سحرية,تحويل رقم أو صورة,2.53,synthetic (montage-kit),montage-kit,,magic-wand,
 08_magic-sparkle/kit-teleport.wav,08_magic-sparkle,انتقال فوري,ظهور مفاجئ,1.36,synthetic (montage-kit),montage-kit,,teleport,
+04_ui-quiz/saas-pop-up.wav,04_ui-quiz,بوب ظهور (Pop up),ظهور عنصر أو نص على الشاشة,0.63,real (from videos),v8,0.2,Pop up,UNVERIFIED (ريل ترويجي لباك مدفوع)
+04_ui-quiz/saas-counter.wav,04_ui-quiz,عدّاد أرقام (Counter),أرقام بتتصاعد أو عدّاد نتيجة/نسبة,3.91,real (from videos),v8,1.06,Counter,UNVERIFIED (ريل ترويجي لباك مدفوع)
+04_ui-quiz/saas-click.wav,04_ui-quiz,كليك واجهة (Click),ضغطة زر أو اختيار خيار,0.79,real (from videos),v8,5.02,Click,UNVERIFIED (ريل ترويجي لباك مدفوع)
+04_ui-quiz/saas-bleep-bloop.wav,04_ui-quiz,بليب بلوب (Bleep Bloop),إشعار تقني خفيف أو تحميل,1.11,real (from videos),v8,6.14,Bleep Bloop,UNVERIFIED (ريل ترويجي لباك مدفوع)
+04_ui-quiz/saas-enter.wav,04_ui-quiz,إدخال (Enter),تأكيد أو دخول عنصر,0.59,real (from videos),v8,8.06,Enter,UNVERIFIED (ريل ترويجي لباك مدفوع)
+04_ui-quiz/saas-interface.wav,04_ui-quiz,واجهة تقنية (Interface),شاشة أو لوحة بتشتغل: نقرات وبيبات,2.57,real (from videos),v8,8.66,Interface,UNVERIFIED (ريل ترويجي لباك مدفوع)
+07_risers-build/saas-riser.wav,07_risers-build,رايزر قصير (Riser),تصاعد قصير قبل كشف أو ضربة,1.29,real (from videos),v8,11.4,Riser,UNVERIFIED (ريل ترويجي لباك مدفوع)
+02_whoosh-transitions/premium-whoosh.wav,02_whoosh-transitions,ووش طويل (Whoosh),انتقال طويل أو حركة كاميرا بطيئة,2.15,real (from videos),v9,0.44,Whoosh,UNVERIFIED (ريل ترويجي لباك مدفوع)
+04_ui-quiz/premium-pop.wav,04_ui-quiz,بوب قصير (Pop),ظهور نقطة أو أيقونة صغيرة,0.30,real (from videos),v9,2.74,Pop,UNVERIFIED (ريل ترويجي لباك مدفوع)
+04_ui-quiz/premium-click.wav,04_ui-quiz,كليك حاد (Click),ضغطة سريعة,0.25,real (from videos),v9,3.84,Click,UNVERIFIED (ريل ترويجي لباك مدفوع)
+05_real-foley/premium-typing.wav,05_real-foley,كتابة على كيبورد (Typing),ظهور نص حرف حرف,2.11,real (from videos),v9,4.94,Typing,UNVERIFIED (ريل ترويجي لباك مدفوع)
+05_real-foley/premium-shutter.wav,05_real-foley,عدسة كاميرا (Shutter),لقطة صورة أو تجميد فريم,0.79,real (from videos),v9,8.42,Shutter,UNVERIFIED (ريل ترويجي لباك مدفوع)
+05_real-foley/premium-glass-break.wav,05_real-foley,كسر زجاج (Glass Break),كسر أو صدمة أو نهاية,0.75,real (from videos),v9,9.94,Glass Break,UNVERIFIED (ريل ترويجي لباك مدفوع)
+03_hits-impacts/premium-boom.wav,03_hits-impacts,بوم عميق (Boom),ضربة قوية للكشف أو العنوان,2.05,real (from videos),v9,11.04,Boom,UNVERIFIED (ريل ترويجي لباك مدفوع)
+05_real-foley/club-gear.wav,05_real-foley,ترس ميكانيكي (Gear),آلة بتشتغل أو عنصر بيتحرّك,0.84,real (from videos),v10,1.5,Gear,UNVERIFIED (ريل ترويجي لباك مدفوع)
+06_mood-tension/club-vibrating-low-end.wav,06_mood-tension,اهتزاز باص (Vibrating Low End),توتر خفيف أو تحضير قبل ضربة,1.39,real (from videos),v10,3.6,Vibrating Low End,UNVERIFIED (ريل ترويجي لباك مدفوع)
+04_ui-quiz/club-sci-fi-click.wav,04_ui-quiz,كليك خيال علمي (Sci Fi Click),ظهور واجهة مستقبلية,0.54,real (from videos),v10,6.4,Sci Fi CLICK,UNVERIFIED (ريل ترويجي لباك مدفوع)
+07_risers-build/club-cinematic-reverse.wav,07_risers-build,عكس سينمائي (Cinematic Reverse),سحب للخلف قبل ضربة أو تغيير مشهد,2.47,real (from videos),v10,7.72,Cinematic Reverse,UNVERIFIED (ريل ترويجي لباك مدفوع)
+04_ui-quiz/club-sci-fi-games.wav,04_ui-quiz,ألعاب خيال علمي (Sci Fi Games),بيب ألعاب للنتيجة أو المستوى,0.60,real (from videos),v10,10.94,Sci Fi Games,UNVERIFIED (ريل ترويجي لباك مدفوع)
+03_hits-impacts/club-impact-dark.wav,03_hits-impacts,ضربة مظلمة (Impact Dark),كشف درامي أو نتيجة صادمة,2.17,real (from videos),v10,12.9,Impact Dark,UNVERIFIED (ريل ترويجي لباك مدفوع)

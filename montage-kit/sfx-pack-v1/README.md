@@ -225,4 +225,34 @@
 
 **المصادر:** فيديو 1 = Best Sound Effects for Video Editing · فيديو 2 = Best Sound Effects That Will Make Your Videos More Engaging · فيديو 3 = 50 Free SFX Every Video Editor Needs
 
+## 📌 إضافات 26 تشرين الثاني (20 صوت، المصدر v8 إلى v10)
+
+انقصّت من 3 ريلات ترويجية لباكات مؤثرات. الأسماء من الكتابة اللي ظهرت على الشاشة، والتقطيع من تحليل الطاقة (ما بسمع الصوت). كل صوت فُحص ضد المكتبة: **`Money` ما انضاف لأنه نفس `cash-register`.**
+> ⚠️ **حقوق:** الأصوات التالية رخصتها غير مؤكدة (`UNVERIFIED` بـ `catalog.csv`)، فبالنشر الأضمن بدائل `kit-*`. `club-vibrating-low-end` قريب بالشكل من `whoosh-fire`.
+
+| الملف | المجلد | الصوت | المصدر |
+|---|---|---|---|
+| `saas-pop-up` | 04_ui-quiz | بوب ظهور | v8 (AmanFX Saas) |
+| `saas-counter` | 04_ui-quiz | عدّاد أرقام (3.9 ث) | v8 |
+| `saas-click` | 04_ui-quiz | كليك واجهة | v8 |
+| `saas-bleep-bloop` | 04_ui-quiz | بليب بلوب | v8 |
+| `saas-enter` | 04_ui-quiz | إدخال | v8 |
+| `saas-interface` | 04_ui-quiz | واجهة تقنية (2.6 ث) | v8 |
+| `saas-riser` | 07_risers-build | رايزر قصير | v8 |
+| `premium-whoosh` | 02_whoosh-transitions | ووش طويل | v9 (Premium SFX) |
+| `premium-pop` | 04_ui-quiz | بوب قصير | v9 |
+| `premium-click` | 04_ui-quiz | كليك حاد | v9 |
+| `premium-typing` | 05_real-foley | كتابة كيبورد | v9 |
+| `premium-shutter` | 05_real-foley | عدسة كاميرا | v9 |
+| `premium-glass-break` | 05_real-foley | كسر زجاج | v9 |
+| `premium-boom` | 03_hits-impacts | بوم عميق | v9 |
+| `club-gear` | 05_real-foley | ترس | v10 (proeditorsclub) |
+| `club-vibrating-low-end` | 06_mood-tension | اهتزاز باص | v10 |
+| `club-sci-fi-click` | 04_ui-quiz | كليك خيال علمي | v10 |
+| `club-cinematic-reverse` | 07_risers-build | عكس سينمائي | v10 |
+| `club-sci-fi-games` | 04_ui-quiz | بيب ألعاب | v10 |
+| `club-impact-dark` | 03_hits-impacts | ضربة مظلمة | v10 |
+
+قواعد استعمالها بالمونتاج: `docs/project-docs/montage-sfx-rules-ar.md`.
+
 </div>
